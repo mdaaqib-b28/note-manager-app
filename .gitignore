@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+*.log
+
+# Documentation files (not needed on GitHub)
+README.md
+DEPLOYMENT_GUIDE.md
+DEPLOYMENT.md
+GITHUB_SETUP.md
+
